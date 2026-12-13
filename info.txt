@@ -1,0 +1,8 @@
+Cedar Residence:101:12 Olive Street:24:2008:yes
+Sunrise Towers:102:5 Jasmine Avenue:36:2015:no
+Moonlight Apartments:103:18 Rose Street:18:1999:yes
+Green Valley Building:104:7 Fig Lane:30:2012:no
+Golden Heights:105:22 Orange Street:42:2020:yes
+Blue Sky Residence:106:9 Lemon Road:16:2005:no
+Palm Court:107:14 Almond Street:28:2018:yes
+River View Apartments:108:3 Cedar Avenue:20:2010:no
